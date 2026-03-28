@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22150,["/NieR-Replicant-ver.1.22474487139/_next/static/chunks/0nzei9dv0~6_9.js","/NieR-Replicant-ver.1.22474487139/_next/static/chunks/0dbhjjzl8qfwv.js","/NieR-Replicant-ver.1.22474487139/_next/static/chunks/0st4pyg5mx4bg.js"],"EditorShell"]
+3:I[97367,["/NieR-Replicant-ver.1.22474487139/_next/static/chunks/0nzei9dv0~6_9.js","/NieR-Replicant-ver.1.22474487139/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/NieR-Replicant-ver.1.22474487139/_next/static/chunks/0st4pyg5mx4bg.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"KK5jwYtvtObf7RYbbvnso"}
+5:null
